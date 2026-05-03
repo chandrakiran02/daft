@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/chandrakiran/RAFT/cmake-build-debug",
+  "command": "/usr/bin/g++ -I/home/chandrakiran/RAFT/src/common -I/home/chandrakiran/RAFT/src/consensus -I/home/chandrakiran/RAFT/src/network -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles/RAFT.dir/src/consensus/raft_node.cpp.o -c /home/chandrakiran/RAFT/src/consensus/raft_node.cpp",
+  "file": "/home/chandrakiran/RAFT/src/consensus/raft_node.cpp",
+  "output": "/home/chandrakiran/RAFT/cmake-build-debug/CMakeFiles/RAFT.dir/src/consensus/raft_node.cpp.o"
+},
+{
+  "directory": "/home/chandrakiran/RAFT/cmake-build-debug",
+  "command": "/usr/bin/g++ -I/home/chandrakiran/RAFT/src/common -I/home/chandrakiran/RAFT/src/consensus -I/home/chandrakiran/RAFT/src/network -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles/RAFT.dir/src/network/tcp_mesh.cpp.o -c /home/chandrakiran/RAFT/src/network/tcp_mesh.cpp",
+  "file": "/home/chandrakiran/RAFT/src/network/tcp_mesh.cpp",
+  "output": "/home/chandrakiran/RAFT/cmake-build-debug/CMakeFiles/RAFT.dir/src/network/tcp_mesh.cpp.o"
+},
+{
+  "directory": "/home/chandrakiran/RAFT/cmake-build-debug",
+  "command": "/usr/bin/g++ -I/home/chandrakiran/RAFT/src/common -I/home/chandrakiran/RAFT/src/consensus -I/home/chandrakiran/RAFT/src/network -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles/RAFT.dir/src/main.cpp.o -c /home/chandrakiran/RAFT/src/main.cpp",
+  "file": "/home/chandrakiran/RAFT/src/main.cpp",
+  "output": "/home/chandrakiran/RAFT/cmake-build-debug/CMakeFiles/RAFT.dir/src/main.cpp.o"
+}
+]

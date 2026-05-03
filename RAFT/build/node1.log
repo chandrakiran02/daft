@@ -1,0 +1,565 @@
+No persistent state found. Starting fresh.
+ Successfully listening on port 9000
+Timer Expired 
+
+ ELECTION TIMEOUT! Starting election for Term 1...
+[WARN] No connection to 127.0.0.2, skipping VoteRequest.
+[WARN] No connection to 127.0.0.3, skipping VoteRequest.
+Timer Expired 
+
+ ELECTION TIMEOUT! Starting election for Term 2...
+[WARN] No connection to 127.0.0.2, skipping VoteRequest.
+[WARN] No connection to 127.0.0.3, skipping VoteRequest.
+Timer Expired 
+
+ ELECTION TIMEOUT! Starting election for Term 3...
+[WARN] No connection to 127.0.0.2, skipping VoteRequest.
+[WARN] No connection to 127.0.0.3, skipping VoteRequest.
+Timer Expired 
+
+ ELECTION TIMEOUT! Starting election for Term 4...
+[WARN] No connection to 127.0.0.2, skipping VoteRequest.
+[WARN] No connection to 127.0.0.3, skipping VoteRequest.
+peer COnnected : on fd ::  18
+Timer Expired 
+
+ ELECTION TIMEOUT! Starting election for Term 5...
+[WARN] No connection to 127.0.0.3, skipping VoteRequest.
+17 Bytes read from FD: 18
+
+ I AM THE NEW LEADER FOR TERM 5!
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+Timer Expired 
+[WARN] No connection to 127.0.0.3, skipping send.
+21 Bytes read from FD: 18
+peer COnnected : on fd ::  21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 
+21 Bytes read from FD: 18
+21 Bytes read from FD: 21
+Timer Expired 
+21 Bytes read from FD: 21
+21 Bytes read from FD: 18
+Timer Expired 

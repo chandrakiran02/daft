@@ -1,0 +1,23 @@
+0.0 : understanding of kernel level operations and how sockets , system calls actually work,and where epoll fits in: 
+				https://chatgpt.com/c/69ec60a1-a598-83e8-845c-433e9448efa2
+
+
+1. why edge triggered epoll + drain till empty causes starvation + buffer overflow problems, and how i fixed that 
+1.1 Multi Reactor Pattern
+1.2 Ring Buffers
+2. spearate thread dispatch when commiting to disk , so that raft layer io will not block the network layer...
+
+
+
+if 2 leaders exist, and and client connects to the cluster partition with the less number of people : then client will timeout becs the leader dosent give him a signal that his op is commited. eventually the client picks another ip at random and tries to request for append.
+eventually he hits the cluster with majority nodes. 
+
+ack from follower lost, for append entries rpc. -> next heart beat lo logs mismatch itay, and log reconstruction hapens. which dosent go anywhere.
+
+how log deletions are handled ?
+
+what happens if minority wins? will the up to date logs have to delete their logs?
+
+
+UPDATE : we will store node ids as integers at the application layer, .. the network layer explicitly parses the ids sent by the AL.
+
